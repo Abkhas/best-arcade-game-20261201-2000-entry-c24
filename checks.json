@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "name": "authorship",
+      "result": "PASS",
+      "detail": "1201 authored lines, main.ts sha 46d5e061 != starter a49a31dd"
+    },
+    {
+      "name": "dossier",
+      "result": "PASS",
+      "detail": "608920 B sha 5da25e70 byte-identical x2, mode 0o644"
+    },
+    {
+      "name": "game_files",
+      "result": "PASS",
+      "detail": "13 entries, 39798 B"
+    },
+    {
+      "name": "hud",
+      "result": "PASS",
+      "detail": "score/wave/lives/shards/hull/debt/due/boss present"
+    },
+    {
+      "name": "no_network",
+      "result": "PASS",
+      "detail": "0 external refs"
+    },
+    {
+      "name": "references",
+      "result": "PASS",
+      "detail": "24 relative imports, 3 node: builtins, 0 bare package specifiers"
+    },
+    {
+      "name": "screenshots",
+      "result": "PASS",
+      "detail": "1-cover.jpg 116461 B; 2-decision.jpg 116286 B; 3-gameover.jpg 84523 B; 4-moment.jpg 107533 B"
+    },
+    {
+      "name": "sim",
+      "result": "PASS",
+      "detail": "sim: 114 passed, 0 failed"
+    }
+  ]
+}
